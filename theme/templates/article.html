@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block title %}{{ article.title }} - {{ SITENAME }}{% endblock %}
+{% block content %}
+<article class="single-article">
+    <header>
+        <h1>{{ article.title }}</h1>
+        <p>Posted on <time datetime="{{ article.date.isoformat() }}">{{ article.locale_date }}</time> by {{ article.author }}</p>
+    </header>
+    <div class="content">
+        {{ article.content }}
+    </div>
+</article>
+{% endblock %}

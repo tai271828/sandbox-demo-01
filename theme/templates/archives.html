@@ -1,0 +1,1 @@
+{% extends "base.html" %}{% block content %}<h1>Archives</h1><ul>{% for article in dates %}<li>{{ article.date.strftime("%Y-%m-%d") }}: <a href="{{ SITEURL }}/{{ article.url }}">{{ article.title }}</a></li>{% endfor %}</ul>{% endblock %}
