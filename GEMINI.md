@@ -1,0 +1,7 @@
+- I want to build from scratch a deployable static website hosted on github free service.
+- it is a blog
+- the theme style of the blog is mansonry
+- the blog is built with python pelican, the blog tool.
+- by default, create 3 posts. one post with 1 chapter of bible, as example
+- manage the python virtual environment with the system wise uv
+-
